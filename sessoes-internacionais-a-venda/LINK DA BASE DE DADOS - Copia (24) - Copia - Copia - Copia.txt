@@ -1,0 +1,10 @@
+Segue abaixo para visualização a base de dados para os grupos do telegram:
+
+https://docs.google.com/spreadsheets/d/1UPH-t_Pp1XKx1oJ1SJiaVyb9G5_cKcea/edit?usp=sharing&ouid=108705599969307349417&rtpof=true&sd=true
+
+a base é e continuará a ser atualizada SEMANALMENTE ou a cada 15 dias para remover grupos que estão com links inacessiveis.
+ 
+
+OBS: Não é possível realizar o DOWNLOAD do arquivo, você precisa buscar o nicho desejado e digitar o link do grupo encontrado no navegador.
+
+OBS2: Uma dica muito útil é FILTRAR pelo seu nicho ou segmento, utilizando a busca no excell. (Pelo computador se você digitar o botão CTRL + F a barra de busca abre, e você digita o seu segmento)
